@@ -1,19 +1,18 @@
-# My Data Analysis/Science portfolio Website
-# My Data Portfolio Website
+# Jimmy Odigiri Ukaba: Portfolio
 
-This repository contains the source code for my Data Analysis/Science portfolio, hosted on GitHub Pages.
-## Live Site
-** [View Portfolio](https://github.com/jimmyukaba1234-prog/jimmyukaba1234-prog.github.io/tree/main) **
+Source for my portfolio site, **[jimmyukaba1234-prog.github.io](https://jimmyukaba1234-prog.github.io/)**. I'm an AI Engineer in Lagos, Nigeria, building AI agents, RAG systems and data platforms.
 
-## Technologies Used
-- GitHub Pages for hosting- Jekyll for static site generation
-- GitHub-flavored Markdown for content
+## Pages
+- `index.md`: Home
+- `work.md`: projects and experience
+- `education.md`: education and certifications
+- `community.md`: teaching and community
+- `ventures.md`: Entraccess and Entrusta
 
-## How to Update1. Edit the Markdown files in this repository
-2. Commit and push changes
-3. GitHub Pages automatically rebuilds the site (takes 1-2 minutes)
+## How it's built
+- GitHub Pages with Jekyll
+- One layout in `_layouts/default.html` (navigation, banner, footer and styles)
+- Site settings and navigation in `_config.yml`
 
-## Project Structure
-- `_config.yml` - Site configuration- `index.md` - Homepage content
-- `projects/` - Example Project details page
-- `images/` - Images and static files
+## Updating
+Edit the Markdown pages and commit. GitHub Pages rebuilds the site in a minute or two.

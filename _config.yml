@@ -1,20 +1,27 @@
-# Site settings
-title: "Ukaba Jimmy O - Data Analyst (Automation & ETL Focused)"
-description: "Data Analytics portfolio showcasing machine learning projects and analysis"
-author: "Ukaba Jimmy"
-email: "jimmyukaba1234@gmail.com"
+title: "Jimmy Odigiri Ukaba"
+tagline: "AI Engineer · Lagos, Nigeria"
+description: "Portfolio of Jimmy Odigiri Ukaba, AI Engineer building production AI agents, RAG systems and data platforms."
+author: "Jimmy Odigiri Ukaba"
+email: "jimyukaba@gmail.com"
+github: "https://github.com/jimmyukaba1234-prog"
+linkedin: "https://www.linkedin.com/in/ukaba-jimmy-7b2b44267/"
+cv: "/images/Jimmy_Odigiri_Ukaba_CV.pdf"
 
-# Theme
-theme: jekyll-theme-minimal
+nav:
+  - title: Home
+    url: /
+  - title: Work
+    url: /work/
+  - title: Education & Certifications
+    url: /education/
+  - title: Teaching & Community
+    url: /community/
+  - title: Ventures
+    url: /ventures/
 
-# Social links
-Social linksgithub_username: https://github.com/jimmyukaba1234-prog
-linkedin_username: www.linkedin.com/in/ukaba-jimmy-7b2b44267
-
-# Enable GitHub Pages
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
 
-# Analytics (optional)
-# google_analytics: G-XXXXXXXXXX
+exclude:
+  - README.md
+  - projects/placeholder1.txt
