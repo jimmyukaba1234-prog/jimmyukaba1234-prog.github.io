@@ -7,7 +7,7 @@ permalink: /community/
 ---
 
 ## STEM Instructor (NYSC)
-<p class="meta">STEM Lab, Lagos, Nigeria · March 2024 to April 2025</p>
+<p class="meta">STEM Lab, Ajah, Lagos, Nigeria · 2024 to April 2025</p>
 
 
 During my national service I taught coding, robotics and basic engineering to primary and secondary school students across several Lagos schools.
@@ -17,4 +17,4 @@ During my national service I taught coding, robotics and basic engineering to pr
 - Ran STEM workshops that made complex technical ideas simple and fun.
 
 ## Technology for community
-I also build AI tools for my church community, including the [Guest Journey follow-up platform]({{ '/work/' | relative_url }}) and a RAG assistant that answers visitors' questions.
+As a volunteer, I also build AI tools for my church community, The Elevation Church (TEC) Greater Lekki, including the [TEC Greater Lekki guest assimilation system]({{ '/work/' | relative_url }}) and a RAG assistant that answers visitors' questions.

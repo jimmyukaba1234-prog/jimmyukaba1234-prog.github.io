@@ -10,7 +10,9 @@ permalink: /work/
 
 ## Projects
 
-### Guest Journey: AI Follow-Up Platform
+### TEC Greater Lekki Guest Assimilation System
+<p class="meta">Volunteer project · November 2026 · In use</p>
+
 <p class="tech"><b>Tech:</b> React, Supabase, Llama 3.3 via Groq, Vercel</p>
 
 A live platform that makes sure no first-time church guest gets lost. Guests register by QR code, the follow-up team gets ready-made call lists, and leaders get an AI daily briefing and a live view of growth. Supabase authentication and row-level security keep guest data protected, with automatic model fallback.
@@ -64,6 +66,7 @@ A personal AI voice assistant: type or speak, and it reasons with Gemini, replie
 - Built RAG chatbots for three brands on WhatsApp and the web, grounded in company documents.
 - Built a document AI service for a live KYC workflow with auditable decision codes.
 - Built the AI layer of a marketplace revamp, including a recommendation engine on a self-hosted open-source model on AWS.
+- On my own initiative, built a Support Desk when the CRM subscription lapsed: ticket emails, engineer alerts and a ticket API.
 - Built a lead capture and CRM system, a multi-agent marketing platform and an SEO intelligence system on n8n.
 - Added evaluation, OpenTelemetry tracing and an error-watch agent; caught and fixed an AI gateway silently routing to a cheaper model.
 
@@ -75,6 +78,12 @@ A personal AI voice assistant: type or speak, and it reasons with Gemini, replie
 - Designed, built and deployed an AI trust and safety platform that screens listings and chat messages in English and Nigerian Pidgin.
 - Wrote 325+ automated tests and deployed on AWS with CI/CD, rolling deploys and quick rollback.
 - Cut each moderation verdict from 2 to 6 seconds to under 1 second after evaluating a self-hosted model against a labelled dataset.
+
+### COO & Lead Graphic Designer
+<p class="meta">RJ Service Group · Remote · October 2024 to November 2025</p>
+
+- Led a remote team of six across web, video, social media, marketing, sales and legal, serving clients in Nigeria and Germany.
+- Reviewed every deliverable before it reached clients and resolved disagreements within the team.
 
 ### Data Engineer (Contract)
 <p class="meta">Wiz Systems, New Jersey, United States · Remote · March 2026 to June 2026</p>
@@ -91,3 +100,11 @@ A personal AI voice assistant: type or speak, and it reasons with Gemini, replie
 
 - Built a web scraping system that automated data sourcing for the analytics team.
 - Turned insight reports into visual stories with the visualization team.
+
+### Graphic Designer
+<p class="meta">Eurohome Depot, Ikate, Lagos · Hybrid · 2024 to 2025</p>
+
+### Freelance Graphic Designer
+<p class="meta">Self-employed · 2022 to 2023</p>
+
+- Designed for clients on a smartphone, which funded my laptop and my final-year research.

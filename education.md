@@ -9,13 +9,15 @@ permalink: /education/
 ## Education
 
 ### BSc Statistics
-<p class="meta">Joseph Sarwuan Tarka University (formerly University of Agriculture), Makurdi, Benue State, Nigeria · 2018 to 2023</p>
+<p class="meta">Joseph Sarwuan Tarka University (formerly University of Agriculture), Makurdi, Benue State, Nigeria · April 2018 to August 2023</p>
+
+Final-year thesis: time-series forecasting of electricity usage in Nigeria.
 
 
 ## Certifications
 
 ### Data Science
-<p class="meta">ALX Africa · 13-month programme · Completed February 2026</p>
+<p class="meta">ALX Africa · January 2025 to February 2026</p>
 
 
 ### AI Prompting for Everyone
