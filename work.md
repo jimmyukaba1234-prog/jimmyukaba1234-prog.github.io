@@ -104,6 +104,8 @@ A personal AI voice assistant: type or speak, and it reasons with Gemini, replie
 ### Graphic Designer
 <p class="meta">Eurohome Depot, Ikate, Lagos · Hybrid · 2024 to 2025</p>
 
+- Handled graphic design for the company.
+
 ### Freelance Graphic Designer
 <p class="meta">Self-employed · 2022 to 2023</p>
 
